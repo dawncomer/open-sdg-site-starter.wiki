@@ -1,0 +1,1 @@
+If you have any suggestions for this material, please feel free to [raise an issue](https://github.com/dawncomer/open-sdg-site-starter/issues); or if you have any additional questions that are not covered, please feel free to <a href="mailto:sdg@lacity.org">contact us</a>.
