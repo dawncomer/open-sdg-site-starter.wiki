@@ -1,4 +1,4 @@
-# Welcome to the Los Angeles open-sdg-site-starter wiki!
+# Welcome to the Los Angeles SDGs wiki!
 
 The purpose of this Wiki is to disseminate information on the Los Angeles SDG Data Site.
 
