@@ -22,3 +22,8 @@ non_global_metadata: Local Metadata
 The first step would be to add the fields to this file. The syntax is a little quirky and the indentation is important, but you can copy-paste from an entry to create something new.
 
 Once it has been added to this "schema", you can start using the new field in actual metadata.
+
+# Setting up a page with non-statistical data?
+
+1. 'data_non_statistical' in the metadata must be set to 'true' (this prevents the graph from displaying)
+2. Any amount of arbitrary text can appear after the '---' at the bottom. 
