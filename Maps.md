@@ -11,7 +11,8 @@ Example:
 You will need to find at least one source for an accurate GeoJSON 
 > Example:
 ![LA GeoJson](https://lh3.googleusercontent.com/G1EA50V-3BSZBfPgRzjylG_v1cLdigVFbop9boIAveLoHYbmajKyzgvbLdjdKagiv6JlqqSZiaMovxlpK8zjIytWH7iIbeO19LOdHwRU9LEw61wwrS6ByTS52tDnHz4mPTAan9mL)
-Find Name Property and Id Property in the GeoJson file
+
+Find `nameProperty` and `idproperty` in the GeoJson file you have sourced
 > Example: 
 ![GeoJson Properties](https://lh6.googleusercontent.com/Ov_76vMR3uKEyWE2_g_f0ABWzGeBmbeZpGBeL_CLmQBNk4mJ8BLbYafqQ9oaV86OEarPoYKF-nK8VHr6o5pFqFrfPuXbRpQQh5AEYdS7ZJ0W6rEkUugHjyOTH1nAZrhpwR_zHzCA)
 
