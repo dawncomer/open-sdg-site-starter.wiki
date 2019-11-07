@@ -12,7 +12,7 @@ To add a simple page, like an "About" page:
 ## Option 2:
 To include a page with more functionality:
 1. Follow the above steps
-2. Add the html file in the "_layouts" folder in the **site** repo. 
+2. Add the html file in the "_layouts" folder in the **site** repo.   
 > The first lines of the html file should look something like, depending on what you want to include:
 > `{% include multilingual.html %}`  
 > `{% include head.html %}`  
