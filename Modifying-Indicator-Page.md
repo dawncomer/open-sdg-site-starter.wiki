@@ -9,7 +9,7 @@
 
 # Embed custom feature as main content
 ![main content embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/13.png?raw=true)  
-Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:
+Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:    
 ![prose.io embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/11.png?raw=true)  
 To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter `---` the embedded code:
 ![github embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/14.png?raw=true)  
