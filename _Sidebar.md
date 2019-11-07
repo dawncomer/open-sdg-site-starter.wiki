@@ -16,9 +16,9 @@
 
 [[Modifying Indicator Page]]
 
-[[Data Summary]]
-
 [[Maps]]
+
+[[Data Summary]]
 
 [[Production Deployment]]
 
