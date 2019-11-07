@@ -14,7 +14,7 @@ To do the same through Github, go to the indicator metadata file in your data re
 
 # Change National Metadata label to 'Local Metadata'
 For now, local implementation doesn't need to support multiple languages, so you can just put the text "Local Metadata" directly in the _config.yml file , like so:
-'non_global_metadata: Local Metadata'
+`non_global_metadata: Local Metadata`
 ![local metadata](https://lh5.googleusercontent.com/allDZF-_K7GIOrPYFH0y3aDh3R4y7wSHCnhqAZF-uerXESI-L_2URbc8wiu0eTot917qxWPg_b5KYqz7Hq-Bbn6qXPK4Sjt4f-fBU787P725T7mQA4NRL-WRwSwHCAf4-_kep6aE)
 
 # Leveraging National Metadata fields
