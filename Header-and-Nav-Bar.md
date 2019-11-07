@@ -6,4 +6,4 @@ Place desired image in the site repo at /assets/img/SDG_logo.png, this file over
 In the _config.yml file under `#Menu`, add the menu item you would like to include like so:
 ![Menu item](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/9.png?raw=true)
 
-To make the actual page: [Follow these steps](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/9.png?raw=true) 
+To make the actual page: [Follow these steps](https://github.com/dawncomer/open-sdg-site-starter/wiki/Adding-Page) 
