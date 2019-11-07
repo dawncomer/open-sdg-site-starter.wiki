@@ -20,5 +20,5 @@ To include a page with more functionality:
 > [For more information on how this works](https://jekyllrb.com/docs/includes/)  
 > Wrap your content inside of `<div id="main-content" class="a-class" role="main"> </div>`   
 Example:  
-![Example html file](https://lh5.googleusercontent.com/2-UzebCoC5gz656E_mhkUoit8smg7wcaxBB41zbpPQhr8AGZZZO9sueuAW6ERvZe6QTbKg743WgVQiIzE2rvTZvnwMUFv6O51pZ35PO1)
+![Example html file](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/8.png?raw=true)
 3. Add the javascript file in the "_includes" folder under "/assets/js/"
