@@ -6,7 +6,7 @@
 # Development
 [[General Notes]]
 
-[[Header | Nav Bar]]
+[[Header & Nav Bar]]
 
 [[Adding Page]]
 
