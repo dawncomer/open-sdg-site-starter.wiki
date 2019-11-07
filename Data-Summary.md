@@ -7,9 +7,9 @@
 `.notapplicable {`  
   `background-color: #B7B7B7;`  
 `}`
-3. In the "_prose.yml" file in the **data** repo under: 
-`######### Data Info #########`  
+3. In the "_prose.yml" file in the **data** repo under:   
+`######### Data Info #########`   
       `- name: "reporting_status"`  
 > Add: 
-`- name: 'notapplicable'`
+`- name: 'notapplicable'`  
   `value: 'notapplicable'`
