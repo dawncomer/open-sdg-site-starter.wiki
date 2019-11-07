@@ -10,5 +10,5 @@ Field Names: Good convention to maintain only lowercase letters, numbers, and un
 The YAML format is extremely sensitive about whitespace. Each indent has to be exactly right. 
 
 ## Circle CI
-How the site gets 'built': [Why my changes are not showing up?](https://github.com/dawncomer/open-sdg-site-starter/wiki/FAQ#why-are-my-changes-not-showing-up-on-the-site)
+How the site gets "built": [Why my changes are not showing up?](https://github.com/dawncomer/open-sdg-site-starter/wiki/FAQ#why-are-my-changes-not-showing-up-on-the-site)
 
