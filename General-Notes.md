@@ -1,5 +1,5 @@
-#Folder Structure
-………..
+# Folder Structure
+TBD
 
 # Prose.io
 ## Metadata 
