@@ -1,4 +1,4 @@
-Official Documentation [here](https://open-sdg.readthedocs.io/en/latest/maps/)
+Read the Official Documentation [here](https://open-sdg.readthedocs.io/en/latest/maps/)
 
 ## Additional notes:
 ### 1. Mapbox 
