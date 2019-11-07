@@ -3,10 +3,6 @@
 
 [[About]]
 
-[[Roles and responsibilities]]
-
-[[Design Principles]]
-
 # Development
 [[General Notes]]
 
