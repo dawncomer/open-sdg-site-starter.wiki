@@ -8,6 +8,8 @@
 
 [[Header/ Nav Bar]]
 
+[[Adding Targets and Indicators]]
+
 [[Individual Indicator Page]]
 
 [[Data Summary]]
