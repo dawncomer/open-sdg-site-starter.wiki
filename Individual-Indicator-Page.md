@@ -17,13 +17,12 @@ For now, local implementation doesn't need to support multiple languages, so you
 non_global_metadata: Local Metadata
 ![local metadata](https://lh5.googleusercontent.com/allDZF-_K7GIOrPYFH0y3aDh3R4y7wSHCnhqAZF-uerXESI-L_2URbc8wiu0eTot917qxWPg_b5KYqz7Hq-Bbn6qXPK4Sjt4f-fBU787P725T7mQA4NRL-WRwSwHCAf4-_kep6aE)
 
-
 # Leveraging National Metadata fields
-The first step would be to add the fields to this file. The syntax is a little quirky and the indentation is important, but you can copy-paste from an entry to create something new.
+The first step would be to add the fields to the _prose.yml file in the data repo. The syntax is a little quirky and the **indentation is important**, but you can copy-paste from an entry to create something new.
 
 Once it has been added to this "schema", you can start using the new field in actual metadata.
 
 # Setting up a page with non-statistical data?
 
-1. 'data_non_statistical' in the metadata must be set to 'true' (this prevents the graph from displaying)
-2. Any amount of arbitrary text can appear after the '---' at the bottom. 
+1. `data_non_statistical` in the metadata must be set to `true` (this prevents the graph from displaying)
+2. Any amount of arbitrary text can appear after the `---` at the bottom. 
