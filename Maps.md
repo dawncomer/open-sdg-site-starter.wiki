@@ -3,7 +3,7 @@ Read the Official Documentation [here](https://open-sdg.readthedocs.io/en/latest
 ## Additional notes:
 ### 1. Mapbox 
 We used **Mapbox** to create our maps: [Mapbox Documentation](https://docs.mapbox.com/api/)  
-You will have to make an account and get an access token: [Mapbox Access token](https://account.mapbox.com/access-tokens/)  
+You will have to make an account and get an **access token**: [Mapbox Access token](https://account.mapbox.com/access-tokens/)  
 Example:  
 ![Map Box Example](https://lh4.googleusercontent.com/kReJ7xtkxBbVetkcQo57T09Xt0PaeJZ7iDSRT3Oa39sW1PVQ3mmZG6KdRvu8Q4x2iDG4p9Dv-4yDeD9pAJq9pPsoxKpZXFyT0JyGlOnzv-2Tbvs7Q151fSIXleeNSIocP0RLTriL)
 
