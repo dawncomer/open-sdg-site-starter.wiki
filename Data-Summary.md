@@ -10,6 +10,6 @@
 3. In the "_prose.yml" file in the **data** repo under:   
 `######### Data Info #########`   
       `- name: "reporting_status"`  
-> Add: 
+Add:  
 `- name: 'notapplicable'`  
   `value: 'notapplicable'`
