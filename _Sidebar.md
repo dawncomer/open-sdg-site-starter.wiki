@@ -10,6 +10,8 @@
 
 [[Adding Page]]
 
+[[Adding Goals by Target]]
+
 [[Adding Targets and Indicators]]
 
 [[Modifying Indicator Page]]
