@@ -2,10 +2,10 @@
 ![tab embed](https://lh3.googleusercontent.com/9iEbQ37PeYkeU3-RycE5Kx_dl4R29_NuXwV9m2XaPPV1yjyeJMziZ5WxjwJRULFgdAp_2lakRl0Ba3C1JyH-Yp8LsQ7jFKauZelxFSpw)
 1. In the "_layouts" folder, add this file: [indicator.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_layouts/indicator.html) 
 2. In the "_includes" folder, add this file: [autotrack.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/autotrack.html)
-3. In the "_includes/components" folder:
-* Add this file: [data-notice.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/data-notice.html) 
-* Add this file: [edit-buttons.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/edit-buttons.html)
-* Add this file: [indicator-content.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/indicator-content.html)
+3. In the "_includes/components" folder add these files:
+* [data-notice.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/data-notice.html) 
+* [edit-buttons.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/edit-buttons.html)
+* [indicator-content.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/indicator-content.html)
 
 # Embed custom feature as main content
 ![main content embed](https://lh4.googleusercontent.com/0xozytW_qFx_2MPo73IC2Sdy-5xKN0lxAjgWUlmo5XeZj4wB52ThSvrMjqsDlpYVyFCyTzeLjOKW2REexM7bHGV08s6ocFDx9Pe77deaSNE0Xs3sH327rr7I9qXXLQDNkDEWwyN5)
