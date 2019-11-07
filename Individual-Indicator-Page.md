@@ -1,5 +1,5 @@
 # Add a tab to embed custom feature
-![tab embed](https://lh4.googleusercontent.com/sIAM2v7vicBU7LoKpphC87Mfh0fvCjzVgMwGtEQDCrjzf7I3tiM3k1ZTc32NEDvTWfKH31nnr7ImSIqdUdmevqzl5_vkcypLITO3ifkbQi1iZNSBXCnCeSpGCRnVmhoTdtuZU8ES)
+![tab embed](https://lh4.googleusercontent.com/0xozytW_qFx_2MPo73IC2Sdy-5xKN0lxAjgWUlmo5XeZj4wB52ThSvrMjqsDlpYVyFCyTzeLjOKW2REexM7bHGV08s6ocFDx9Pe77deaSNE0Xs3sH327rr7I9qXXLQDNkDEWwyN5)
 1. Add indicator.html
 2. Add autotrack.html
 3. Add edit-buttons.html
