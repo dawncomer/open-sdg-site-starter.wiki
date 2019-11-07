@@ -1,5 +1,6 @@
 Read the Official Documentation [here](https://open-sdg.readthedocs.io/en/latest/maps/)
 
+[Working Example of LA Map](https://lindamejia.github.io/open-sdg-site-starter/1-1-1/)
 ## Additional notes:
 ### 1. Mapbox 
 We used **Mapbox** to create our maps: [Mapbox Documentation](https://docs.mapbox.com/api/)  
