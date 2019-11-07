@@ -1,12 +1,12 @@
 # Add a tab to embed custom feature
-![tab embed](https://lh4.googleusercontent.com/0xozytW_qFx_2MPo73IC2Sdy-5xKN0lxAjgWUlmo5XeZj4wB52ThSvrMjqsDlpYVyFCyTzeLjOKW2REexM7bHGV08s6ocFDx9Pe77deaSNE0Xs3sH327rr7I9qXXLQDNkDEWwyN5)
+![tab embed](https://lh3.googleusercontent.com/9iEbQ37PeYkeU3-RycE5Kx_dl4R29_NuXwV9m2XaPPV1yjyeJMziZ5WxjwJRULFgdAp_2lakRl0Ba3C1JyH-Yp8LsQ7jFKauZelxFSpw)
 1. Add indicator.html
 2. Add autotrack.html
 3. Add edit-buttons.html
 4. Add indicator-content.html (maybe)
 
 # Embed custom feature as main content
-![main content embed](https://lh6.googleusercontent.com/avgPdjcNqGIKp4kA3-uXrbQ4JCiZbIPUwyltQeMudqViB9lGA5MD6Gm6Mx22-6a3yMkwo4ZUp3CL3oyIqevtGABnb-BI_wk-cBbox18G)
+![main content embed](https://lh4.googleusercontent.com/0xozytW_qFx_2MPo73IC2Sdy-5xKN0lxAjgWUlmo5XeZj4wB52ThSvrMjqsDlpYVyFCyTzeLjOKW2REexM7bHGV08s6ocFDx9Pe77deaSNE0Xs3sH327rr7I9qXXLQDNkDEWwyN5)
 Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:
 ![prose.io embed](https://lh6.googleusercontent.com/GobzTPttnpC3L-aUitNrnLvyDEG2j9l4AfXIcRB9W18nSb-69zCVQmOCBrl1UdXgyQ3E5bE_GiE6a3b-YOvzTmuuD4MP7ZWGrGYUh3bl)
 To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter (or “---”) the embedded code:
