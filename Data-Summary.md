@@ -13,3 +13,4 @@
 Add:  
 `- name: 'notapplicable'`  
      `value: 'notapplicable'`
+_Refer to [this](https://github.com/dawncomer/open-sdg-data-starter/blob/develop/_prose.yml) for proper format (indentation is important)_
