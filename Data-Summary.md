@@ -1,6 +1,6 @@
 # Changing progress bar to have “Not Applicable”
 
-![Progress Bars](https://lh5.googleusercontent.com/A5uUBskYYbqY7ddPlQpN0VreRLbnDpgee09jYIyS2bhsCalJUJQqDKZdXR25usVMuebcsWWn7PgJGxvFqDLJ2wNJVLxXLX47spQ2Z7R0)
+![Progress Bars](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/4.png?raw=true)
 
 1. In the "_layouts" folder of the **site** repo add this file: [reporting-status.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_layouts/reportingstatus.html)
 2. In the "/assets/css/custom.scss" file add:  
