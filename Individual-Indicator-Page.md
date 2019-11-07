@@ -12,9 +12,9 @@ Head to Prose.io via the “edit metadata” button under the edit tab, click on
 To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter `---` the embedded code:
 ![github embed](https://lh3.googleusercontent.com/RmrYjzr6ZMOeaOPekCmpHa7fxIvk9Mlef7ZY2mmzNMVqkD0Xa3xWXNbcdorl8Y4fDI0tn3pqsnn6NosxBSdS5xUmfVsqa7fJSZZWBjUtiMs-Z-NjD3TYOCddTfkDtlpekD4ufKY-)
 
-Change National Metadata label to 'Local Metadata'
+# Change National Metadata label to 'Local Metadata'
 For now, local implementation doesn't need to support multiple languages, so you can just put the text "Local Metadata" directly in the _config.yml file , like so:
-non_global_metadata: Local Metadata
+'non_global_metadata: Local Metadata'
 ![local metadata](https://lh5.googleusercontent.com/allDZF-_K7GIOrPYFH0y3aDh3R4y7wSHCnhqAZF-uerXESI-L_2URbc8wiu0eTot917qxWPg_b5KYqz7Hq-Bbn6qXPK4Sjt4f-fBU787P725T7mQA4NRL-WRwSwHCAf4-_kep6aE)
 
 # Leveraging National Metadata fields
