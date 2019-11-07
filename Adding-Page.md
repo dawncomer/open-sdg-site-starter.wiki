@@ -7,6 +7,7 @@ To add a simple page, like an "About" page:
 `permalink: /about/ `  
 `layout: page`  
 `---  `
+3. Below the `---` add your content
 
 ## Option 2:
 To include a page with more functionality:
