@@ -10,7 +10,7 @@
 # Development
 [[General Notes]]
 
-[[Nav Bar]]
+[[Headed/Nav Bar]]
 
 [[Individual Indicator Page]]
 
