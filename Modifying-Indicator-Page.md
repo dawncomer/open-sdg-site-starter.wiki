@@ -10,14 +10,14 @@
 # Embed custom feature as main content
 ![main content embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/13.png?raw=true)
 Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:
-![prose.io embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/11.png?raw=true)
+![prose.io embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/11.png?raw=true)  
 To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter `---` the embedded code:
-![github embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/14.png?raw=true)
+![github embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/14.png?raw=true)  
 
 # Change National Metadata label to 'Local Metadata'
 For now, local implementation doesn't need to support multiple languages, so you can just put the text "Local Metadata" directly in the _config.yml file , like so:
 `non_global_metadata: Local Metadata`
-![local metadata](https://lh5.googleusercontent.com/allDZF-_K7GIOrPYFH0y3aDh3R4y7wSHCnhqAZF-uerXESI-L_2URbc8wiu0eTot917qxWPg_b5KYqz7Hq-Bbn6qXPK4Sjt4f-fBU787P725T7mQA4NRL-WRwSwHCAf4-_kep6aE)
+![local metadata](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/12.png?raw=true)
 
 # Leveraging National Metadata fields
 The first step would be to add the fields to the _prose.yml file in the data repo. The syntax is a little quirky and the **indentation is important**, but you can copy-paste from an entry to create something new.
