@@ -9,7 +9,7 @@
 ![main content embed](https://lh4.googleusercontent.com/0xozytW_qFx_2MPo73IC2Sdy-5xKN0lxAjgWUlmo5XeZj4wB52ThSvrMjqsDlpYVyFCyTzeLjOKW2REexM7bHGV08s6ocFDx9Pe77deaSNE0Xs3sH327rr7I9qXXLQDNkDEWwyN5)
 Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:
 ![prose.io embed](https://lh6.googleusercontent.com/bXrcQO9-dAFbym1YUv5RujR-fsivNKSQjP-0Lbd3wWAVrWr5NM4xMADcnmH6ff6Ov1Ev4ElOACwI82LDM2I7_xaax81qfIUFG3b3ePUYwJ6_PXFdLTI8vygJANdu924CfJ8cwBC1)
-To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter (or “---”) the embedded code:
+To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter `---` the embedded code:
 ![github embed](https://lh3.googleusercontent.com/RmrYjzr6ZMOeaOPekCmpHa7fxIvk9Mlef7ZY2mmzNMVqkD0Xa3xWXNbcdorl8Y4fDI0tn3pqsnn6NosxBSdS5xUmfVsqa7fJSZZWBjUtiMs-Z-NjD3TYOCddTfkDtlpekD4ufKY-)
 
 Change National Metadata label to 'Local Metadata'
