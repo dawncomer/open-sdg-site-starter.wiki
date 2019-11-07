@@ -12,4 +12,4 @@
       `- name: "reporting_status"`  
 Add:  
 `- name: 'notapplicable'`  
-  `value: 'notapplicable'`
+     `value: 'notapplicable'`
