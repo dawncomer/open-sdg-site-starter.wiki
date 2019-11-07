@@ -1,4 +1,4 @@
-Depending where you have cloned your repo from you may want to modify each goal page to include the Targets next to the Indicators, like so:
+Depending where you cloned your repo from you may want to modify each goal page to include the Targets next to the Indicators, like so:
 ![Goal by Target Page](https://lh5.googleusercontent.com/7Y1jAyS8SaYAS9COJCNh3zPLtT5GG7bekVo3oKf_l3D3RrfcmsB2cwSYJteI86KDhLdlQXT3FTUKRMXf4twlWzjZf9-zgpp6HVN0k1Fx)
 
 In order to do this, you will have to add this file: [goal-by-target.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_layouts/goal-by-target.html) in the "_layouts" folder in the **site** repo. 
