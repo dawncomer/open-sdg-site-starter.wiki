@@ -1,5 +1,5 @@
 # Add a **tab** to embed custom feature
-![tab embed](https://lh3.googleusercontent.com/9iEbQ37PeYkeU3-RycE5Kx_dl4R29_NuXwV9m2XaPPV1yjyeJMziZ5WxjwJRULFgdAp_2lakRl0Ba3C1JyH-Yp8LsQ7jFKauZelxFSpw)
+![tab embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/17.png?raw=true)
 1. In the "_layouts" folder, add this file: [indicator.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_layouts/indicator.html) 
 2. In the "_includes" folder, add this file: [autotrack.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/autotrack.html)
 3. In the "_includes/components" folder add these files:
@@ -8,11 +8,11 @@
 * [indicator-content.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/indicator-content.html)
 
 # Embed custom feature as main content
-![main content embed](https://lh4.googleusercontent.com/0xozytW_qFx_2MPo73IC2Sdy-5xKN0lxAjgWUlmo5XeZj4wB52ThSvrMjqsDlpYVyFCyTzeLjOKW2REexM7bHGV08s6ocFDx9Pe77deaSNE0Xs3sH327rr7I9qXXLQDNkDEWwyN5)
+![main content embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/13.png?raw=true)
 Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:
-![prose.io embed](https://lh6.googleusercontent.com/bXrcQO9-dAFbym1YUv5RujR-fsivNKSQjP-0Lbd3wWAVrWr5NM4xMADcnmH6ff6Ov1Ev4ElOACwI82LDM2I7_xaax81qfIUFG3b3ePUYwJ6_PXFdLTI8vygJANdu924CfJ8cwBC1)
+![prose.io embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/11.png?raw=true)
 To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter `---` the embedded code:
-![github embed](https://lh3.googleusercontent.com/RmrYjzr6ZMOeaOPekCmpHa7fxIvk9Mlef7ZY2mmzNMVqkD0Xa3xWXNbcdorl8Y4fDI0tn3pqsnn6NosxBSdS5xUmfVsqa7fJSZZWBjUtiMs-Z-NjD3TYOCddTfkDtlpekD4ufKY-)
+![github embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/14.png?raw=true)
 
 # Change National Metadata label to 'Local Metadata'
 For now, local implementation doesn't need to support multiple languages, so you can just put the text "Local Metadata" directly in the _config.yml file , like so:
