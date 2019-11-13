@@ -18,8 +18,8 @@ To do the same through Github, go to the indicator metadata file in your data re
 ![Embedded R-Chart](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Screen%20Shot%202019-11-12%20at%204.14.59%20PM.png?raw=true)
 1. After creating you map or chart on R, convert to HTML and copy the code
 2. Create an HTML file in the **site** repo under "_layouts" & paste the code
-3.**Before you commit add the following right before the closing </body> tag (this is important or else the height of the page will not adjust to the embedded map/ chart)**:  
-`<script src="https://pym.nprapps.org/pym.v1.min.js"></script> <script>new pym.Child();</script>` 
+3. **Before you commit add the following right before the closing </body> tag (this is important or else the height of the page will not adjust to the embedded map/ chart)**:  
+![Pym script tag](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Screen%20Shot%202019-11-12%20at%205.12.02%20PM.png?raw=true) 
 4. Create a new markdown file in the **site** repo under "_pages", with the following code:    
 `---`  
 `layout: name-of-html-file`  
