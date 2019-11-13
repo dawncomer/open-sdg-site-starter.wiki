@@ -27,7 +27,7 @@ To do the same through Github, go to the indicator metadata file in your data re
 `title: Title`  
 `permalink: /name-of-html-file/`  
 `---`  
-5. Get the link of the page you just created, should be something like: "https://username.github.io/open-sdg-site-starter/name-of-html-file/"
+5. Get the link of the page you just created, should be something like: `https://username.github.io/open-sdg-site-starter/name-of-html-file/`
 6. This is the link you can in the meta data for the `embedded_feature_url `. Read more on how to do this [here](https://open-sdg.readthedocs.io/en/latest/metadata-format/#embedded-feature-metadata), the code in the meta folder of the indicator should look something like this:
 ![embedded feature code](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Screen%20Shot%202019-11-12%20at%204.55.25%20PM.png?raw=true)
 
