@@ -19,8 +19,8 @@ To do the same through Github, go to the indicator metadata file in your data re
 1. After creating you map or chart on R, convert to HTML and copy the code
 2. Create an HTML file in the **site** repo under "_layouts" & paste the code
 > **Before committing add the following right before the closing </body> tag, this is important or else the height of the page will not adjust to the embedded map/ chart.**:
-<script src="https://pym.nprapps.org/pym.v1.min.js"></script>
-<script>new pym.Child();</script>  
+`<script src="https://pym.nprapps.org/pym.v1.min.js"></script>`
+`<script>new pym.Child();</script>` 
 3. Create a new markdown file in the **site** repo under "_pages", with the following code:    
 `---`  
 `layout: name-of-html-file`  
