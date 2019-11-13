@@ -1,19 +1,3 @@
-# Add a **tab** to embed custom feature
-![tab embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/17.png?raw=true)
-1. In the "_layouts" folder, add this file: [indicator.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_layouts/indicator.html) 
-2. In the "_includes" folder, add this file: [autotrack.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/autotrack.html)
-3. In the "_includes/components" folder add these files:
-* [data-notice.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/data-notice.html) 
-* [edit-buttons.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/edit-buttons.html)
-* [indicator-content.html](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_includes/components/indicator-content.html)
-
-# Embed custom feature as main content
-![main content embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/13.png?raw=true)  
-Head to Prose.io via the “edit metadata” button under the edit tab, click on the pencil button and add feature like so:    
-![prose.io embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/11.png?raw=true)  
-To do the same through Github, go to the indicator metadata file in your data repo and add anywhere under the Front Matter `---` the embedded code:
-![github embed](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/14.png?raw=true)  
-
 # Change National Metadata label to 'Local Metadata'
 For now, local implementation doesn't need to support multiple languages, so you can just put the text "Local Metadata" directly in the _config.yml file , like so:
 `non_global_metadata: Local Metadata`  
