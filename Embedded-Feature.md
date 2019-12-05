@@ -16,8 +16,9 @@ To do the same through Github, go to the indicator metadata file in your data re
 
 # Embed R-Chart/ Map
 ![Embedded R-Chart](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Screen%20Shot%202019-11-12%20at%204.14.59%20PM.png?raw=true)
-1. After creating you map or chart on R, convert to HTML and copy the code
+1. After creating your map or chart on R, convert to HTML and copy the code
 2. Create an HTML file in the **site** repo under "_layouts" & paste the code
+> To modify the height of the chart/ map, find the div containing `id="htmlwidget_container"` (at the bottom of the page) and change height to desired pixels. 
 3. Before you commit add the following right before the closing `</body>` tag (**this is important or else the height of the page will not adjust to the embedded map/ chart**):  
 `<script src="https://pym.nprapps.org/pym.v1.min.js"></script>`
 `<script>new pym.Child();</script>`
@@ -28,6 +29,6 @@ To do the same through Github, go to the indicator metadata file in your data re
 `permalink: /name-of-html-file/`  
 `---`  
 5. Get the link of the page you just created, should be something like: `https://username.github.io/open-sdg-site-starter/name-of-html-file/`
-6. This is the link you can in the meta data for the `embedded_feature_url `. Read more on how to do this [here](https://open-sdg.readthedocs.io/en/latest/metadata-format/#embedded-feature-metadata), the code in the meta folder of the indicator should look something like this:
+6. This is the link you can use in the meta data for the `embedded_feature_url`. Read more on how to do this [here](https://open-sdg.readthedocs.io/en/latest/metadata-format/#embedded-feature-metadata), the code in the meta folder of the indicator should look something like this:
 ![embedded feature code](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Screen%20Shot%202019-11-12%20at%204.55.25%20PM.png?raw=true)
 
