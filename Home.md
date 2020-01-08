@@ -1,6 +1,6 @@
 # Welcome to the Los Angeles SDGs wiki!
 
-The purpose of this Wiki is to disseminate information on the Los Angeles SDG Data Site.
+The purpose of this Wiki is to disseminate information on the Los Angeles [SDG Data Reporting Platform](http://sdgdata.lamayor.org/).
 
 The instructions in this Wiki are to be implemented alongside the documentation already provided in the [Open SDG readthedocs](https://open-sdg.readthedocs.io/en/latest/).
 
