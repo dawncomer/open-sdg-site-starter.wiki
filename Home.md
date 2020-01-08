@@ -8,7 +8,7 @@ Open SDG is a reporting platform developed for managing and publishing data and 
 
 The Los Angeles SDG Data Reporting Platform has feature branches, a [staging](https://dawncomer.github.io/open-sdg-site-starter/) and [live](https://sdgdata.lamayor.org/) website, allowing web/data developments to be tested on our unadvertised feature branches before being merged into the staging site for final checks. The code for these websites is split across 5 repositories which ensures the NRP is modular and inter-operable.
 
-- [Los Angeles SDGs: open-sdg-data-starter](https://github.com/dawncomer/open-sdg-data-starter) contains all the data and metadata for your implementation. A starter template is available here. Data and metadata imports, validation, and pre-processing are all handled here. 
+- [Los Angeles SDGs: open-sdg-data-starter](https://github.com/dawncomer/open-sdg-data-starter) contains all the data and metadata for your implementation. A starter template is available [here] (https://github.com/open-sdg/open-sdg-data-starter). Data and metadata imports, validation, and pre-processing are all handled here. 
   - It also contains some python scripts to aid cloning and the removal of country specific data/metadata.
 - [Los Angeles SDGs: open-sdg-site-starter](https://github.com/dawncomer/open-sdg-site-starter) contains all the content, configuration, and customisations that are specific to our implementation. A starter template is available [here](https://github.com/open-sdg/open-sdg-site-starter). This functions as our own custom Jekyll site.
 - [Open SDG: open-sdg](https://github.com/open-sdg/open-sdg) provides the core layouts, styling, and functionality for your site. This is a Jekyll theme designed to be easily customized if needed.
