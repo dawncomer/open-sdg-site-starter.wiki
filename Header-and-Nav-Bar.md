@@ -1,5 +1,5 @@
 # Changing the header logo
-Place desired image in the site repo at /assets/img/SDG_logo.png, this file overrides the main logo provided by Open SDG
+Place desired image in the site repo at [/assets/img](https://github.com/dawncomer/open-sdg-site-starter/tree/develop/assets/img) with the name SDG_logo.png, this file overrides the main logo provided by Open SDG
 
 # Adding menu items
 ![Change Menu](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/18.png?raw=true)  
