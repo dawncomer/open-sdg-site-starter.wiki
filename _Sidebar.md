@@ -16,6 +16,10 @@
 
 [[Modifying Indicator Page]]
 
+[[Add National Statistics Comparison]]
+
+[[Add 2030 Goal Line]]
+
 [[Maps]]
 
 [[Embedded Feature]]
