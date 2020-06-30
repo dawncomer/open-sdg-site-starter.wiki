@@ -6,4 +6,4 @@ To proceed to add a national comparison add the following function to the indica
 
 ![national data function](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/National%20Data%20Function.png?raw=true)
 
-Then, call the `getNationalData(chartInfo)` function inside of `this.createpPlot`
+Then, call the `getNationalData(chartInfo)` function inside of `this.createPlot`
