@@ -20,7 +20,7 @@
 
 [[Add 2030 Goal Line]]
 
-[[Add Trends Line]]
+[[Add Trend Line]]
 
 [[Maps]]
 
