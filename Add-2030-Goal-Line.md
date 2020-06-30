@@ -8,4 +8,5 @@
 ![Get Goal Function](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Get%20Goal%20Function.png?raw=true)
 
 4. Lastly, add the code below to the this.createPlot function (you can find an example [here](https://github.com/angelamhkim/open-sdg-site-starter/blob/55ca0d81eb0b3cda53af5012aa4169d4f777524c/_includes/assets/js/indicatorView.js#L626)):
+
 ![annotation](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/annotation%20option.png?raw=true)
