@@ -12,3 +12,5 @@ To do this on your platform:
 
 2. Next, go to the "_layouts" folder and create a new file called "download-metadata.html", and add the code [found here](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/_layouts/download-metadata.html), make sure to add your "Github Organization Name" and "Data Repo Name" in the link (https://[GITHUB ORGANISATION].github.io/[DATA REPO NAME]/meta/all.json) as seen on line 14 below: 
 ![download-metadata](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/download-metadata.png?raw=true)
+
+Now, you should be able to go to the page you've created (https://[GITHUB ORGANISATION].github.io/[DATA REPO NAME]/download-metadata/) and see the button to download all the metadata from your data repo. 
