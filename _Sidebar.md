@@ -30,7 +30,7 @@
 
 [[Production Deployment]]
 
-[[Download all Metadata Button]]
+[[Download ALL the Metadata Button]]
 
 # Other
 [[FAQ]]
