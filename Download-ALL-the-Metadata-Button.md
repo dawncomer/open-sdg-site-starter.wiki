@@ -2,7 +2,8 @@ You may want to download all the metadata to be able to review it on Excel or an
  ![Metadata Button](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Metadata%20Button.png?raw=true)
 
 To do this on your platform:
-1. First, you'll need to create a new page. In your site repo in the "_pages" folder create a new file called "download-metadata.md" and paste in the following code:
+1. First, you'll need to create a new page. In your site repo in the "_pages" folder create a new file called "download-metadata.md" and paste in the following code:    
+
 `---`  
 `layout: download-metadata`.  
 `title: Download Metadata`   
