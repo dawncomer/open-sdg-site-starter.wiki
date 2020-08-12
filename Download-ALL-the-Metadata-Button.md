@@ -5,7 +5,7 @@ To do this on your platform:
 1. First, you'll need to create a new page. In your site repo in the "_pages" folder create a new file called "download-metadata.md" and paste in the following code:    
 
 `---`  
-`layout: download-metadata`.  
+`layout: download-metadata`    
 `title: Download Metadata`   
 `permalink: /download-metadata/`   
 `---`   
