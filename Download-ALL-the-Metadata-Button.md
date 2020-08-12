@@ -8,6 +8,7 @@ To do this on your platform:
 `title: Download Metadata`
 `permalink: /download-metadata/`
 `---`
+
 2. Next, go to the "_layouts" folder and create a new file called "download-metadata.html", and add the following code, make sure to add your "Github Organization Name" and "Data Repo Name" in the link (https://[GITHUB ORGANISATION].github.io/[DATA REPO NAME]/meta/all.json) below: 
 `{%- include multilingual.html -%}`
 `{% include head.html %}`
