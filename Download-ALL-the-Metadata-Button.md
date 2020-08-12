@@ -3,11 +3,11 @@ You may want to download all the metadata to be able to review it on Excel or an
 
 To do this on your platform:
 1. First, you'll need to create a new page. In your site repo in the "_pages" folder create a new file called "download-metadata.md" and paste in the following code:
-`---` 
-`layout: download-metadata` 
-`title: Download Metadata` 
-`permalink: /download-metadata/` 
-`---` 
+`---`  
+`layout: download-metadata`.  
+`title: Download Metadata`   
+`permalink: /download-metadata/`   
+`---`   
 
 2. Next, go to the "_layouts" folder and create a new file called "download-metadata.html", and add the following code, make sure to add your "Github Organization Name" and "Data Repo Name" in the link (https://[GITHUB ORGANISATION].github.io/[DATA REPO NAME]/meta/all.json) below: 
 `{%- include multilingual.html -%}`
