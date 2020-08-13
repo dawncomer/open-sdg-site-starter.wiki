@@ -1,4 +1,4 @@
-Read the Official Documentation [here](https://open-sdg.readthedocs.io/en/latest/maps/)
+Read the Official Documentation [here](https://open-sdg.readthedocs.io/en/latest/maps/)  
 To embed your own map (from R, Tableau, or another source), [click here](https://github.com/dawncomer/open-sdg-site-starter/wiki/Embedded-Feature#embed-r-chart-map)
 
 [Working Example of LA Map](https://lindamejia.github.io/open-sdg-site-starter/1-1-1/)
