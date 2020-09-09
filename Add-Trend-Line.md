@@ -4,7 +4,7 @@ To create a trend line we have used a linear regression javascript library.
 
 `<script src="https://cdn.jsdelivr.net/npm/regression@2.0.1/dist/regression.min.js"></script>`
 
-2. Add the following code, which can also be found here:
+2. Add the following code to this file (open-sdg-site-starter/_includes/assets/js/indicatorView.js), which can also be found here:
 
 ![linear regression function](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Linear%20Regression%20Function.png?raw=true)
 
