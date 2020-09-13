@@ -8,4 +8,4 @@ To create a trend line we have used a linear regression javascript library.
 
 ![linear regression function](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Trends%20Line.png?raw=true)
 
-3. Then, add the points created with the linear regression function to the dataset by adding  `chartInfo.datasets.push(linearRegression(chartInfo))` inside of this.createPlot. [Here is an exmaple](https://github.com/angelamhkim/open-sdg-site-starter/blob/b08df1b60eb75af46117915a896bdf55f62fb2e0/_includes/assets/js/indicatorView.js#L554).
+3. Then, add the points created with the linear regression function to the dataset by adding  `chartInfo.datasets.push(linearRegression(chartInfo))` inside of this.createPlot. [Here is an exmaple](https://github.com/dawncomer/open-sdg-site-starter/blob/ba2e92550008b978e9f87a5b4058f0252611860a/_includes/assets/js/indicatorView.js#L507).
