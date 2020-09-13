@@ -8,4 +8,4 @@ To create a trend line we have used a linear regression javascript library.
 
 ![linear regression function](https://github.com/angelamhkim/open-sdg-site-starter/blob/develop/wiki-images/Trends%20Line.png?raw=true)
 
-3. Then, call the linear regression function by adding  `linearRegression(chartInfo);` inside of [this.createPlot](https://github.com/dawncomer/open-sdg-site-starter/blob/ba2e92550008b978e9f87a5b4058f0252611860a/_includes/assets/js/indicatorView.js#L507)function & [this.updatePlot](https://github.com/dawncomer/open-sdg-site-starter/blob/ba2e92550008b978e9f87a5b4058f0252611860a/_includes/assets/js/indicatorView.js#L398) function.
+3. Then, call the linear regression function by adding  `linearRegression(chartInfo);` inside of [this.createPlot](https://github.com/dawncomer/open-sdg-site-starter/blob/ba2e92550008b978e9f87a5b4058f0252611860a/_includes/assets/js/indicatorView.js#L507) function & [this.updatePlot](https://github.com/dawncomer/open-sdg-site-starter/blob/ba2e92550008b978e9f87a5b4058f0252611860a/_includes/assets/js/indicatorView.js#L398) function.
